@@ -6,7 +6,7 @@ Central index of the landing zone designs in this repository.
 
 | Landing zone | Use case | Main services | Environments | Status |
 | --- | --- | --- | --- | --- |
-| [Confluent Cloud to BigQuery](landing-zones/r.md)  | Stream Kafka events, run ETL, load to BigQuery | Private Service Connect, Dataflow, BigQuery, Secret Manager | dev, uat, prod | Draft design |
+| [Confluent Cloud to BigQuery](landing-zones/Confluent_Cloud_to_BigQuery.md)  | Stream Kafka events, run ETL, load to BigQuery | Private Service Connect, Dataflow, BigQuery, Secret Manager | dev, uat, prod | Draft design |
 
 ## Common standards
 
