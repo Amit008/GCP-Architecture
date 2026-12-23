@@ -12,13 +12,13 @@ Reference architecture for streaming events from Confluent Cloud into BigQuery o
 
 ## Architecture
 
-![Architecture](images/gcp_confluent_landing_zone.png)
+![Architecture](../images/gcp_confluent_landing_zone.png)
 
 Names are shown without the environment suffix. Arrows show data flow; Dataflow workers open the connection to Kafka.
 
 ## Environments
 
-![Dev, UAT and prod](images/gcp_three_environments.png)
+![Dev, UAT and prod](../images/gcp_three_environments.png)
 
 | Folder | Project | Contents |
 | --- | --- | --- |
