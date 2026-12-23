@@ -118,13 +118,5 @@ Recommended additions: Security Command Center, Sensitive Data Protection, and D
 - Peak events per second and average event size.
 - Data residency, retention and personal data rules.
 - Recovery time and recovery point targets, and whether a second region is needed.
-
-## Regenerating the diagrams
-
-Requires Graphviz and `pip install diagrams`.
-
-```bash
-cd diagrams
-python architecture.py
 python environments.py
 ```
