@@ -1,0 +1,18 @@
+GCP Landing Zones
+
+Central index of the landing zone designs in this repository.
+
+Catalogue
+Landing zone	Use case	Main services	Environments	Status
+Confluent Cloud to BigQuery	Stream Kafka events, run ETL, load to BigQuery	Private Service Connect, Dataflow, BigQuery, Secret Manager	dev, uat, prod	Draft design
+Common standards
+
+The designs listed here are expected to follow these, unless their own README says otherwise.
+
+Hierarchy: Organization → Folder → Project → Service.
+Environments: separate dev, uat and prod folders, plus a common folder for shared services.
+Access: least-privilege IAM through groups and service accounts.
+Network: private connectivity and no public IPs on workloads.
+Secrets: stored in Secret Manager, never in the repository.
+Deployment: infrastructure as code with Terraform.
+Cost: budgets, alerts and resource labels.
